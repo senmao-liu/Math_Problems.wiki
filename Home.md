@@ -12,8 +12,12 @@ all real numbers $x$ and $y$,
 
 2. If $c = 0 $, then $(x=x, y=0) \Rightarrow f(f(x)f(0)) + f(x) = f(0)$, which is $f(x) = 0$, therefore $f \equiv 0$. Plug this back into equation (1), it always holds. Therefore $f \equiv 0$ is a feasible solution for $f$ and to find other solutions, we assume $c \ne 0$ and $f(0) \ne 0$ hereafter.
 
-3. If $c \ne 1$, denote $d = c/(c-1)$ (therefore $c+d = cd = c^2/(c-1)$), then $(x=c, y=d) \Rightarrow f(f(c)f(d)) + f(c+d) = f(cd)$, which is $f(0) = 0$ and this contradicts with the assumption of $f(0) \ne 0$. Therefore $c = 1$ and $f(1) = 0$.
+3. If $c \ne 1$, denote $d = c/(c-1)$ (therefore $c+d = cd = c^2/(c-1)$), then $(x=c, y=d) \Rightarrow f(f(c)f(d)) + f(c+d) = f(cd)$, which is $f(0) = 0$ and this contradicts with the assumption of $f(0) \ne 0$. Therefore $c = 1$ and $f(1) = 0$. In other words, $f(x) = 0$ has only one root, which is $x = 1$.
 
-4. $(x=x, y=1) \Rightarrow f(f(x)f(1)) + f(x+1) = f(x)$, which is $f(x+1) = f(x) - 1$. Therefore $f(0) = 1$ and $f(n) = 1 - n$, for any integer $n$.
+4. $(x=x, y=1) \Rightarrow f(f(x)f(1)) + f(x+1) = f(x)$, which is $f(x+1) = f(x) - 1$. Therefore $f(0) = 1$ and $f(n) = 1 - n$, for any integer $n$. In addition, for any integer $n$, $f(x) = n$ has only one root, which is $x = 1 - n$.
 
-5. $(x=x, y=0) \Rightarrow f(f(x)f(0)) + f(x) = f(0)$, which is $f(f(x)) = 1 - f(x)$. Denote $B = \{x: f(x) = 1-x\}$. Currently we know that any integer is in $B$, including $0$ and $1$.
+5. $(x=x, y=0) \Rightarrow f(f(x)f(0)) + f(x) = f(0)$, which is $f(f(x)) = 1 - f(x)$. Denote $B = $ { $x: f(x) = 1-x$ }. Currently we know that (1) any integer is in $B$, including $0$ and $1$; (2) the range of function $f$ is included in $B$.
+
+6. Suppose there exist two values $u_0$ and $v_0$ ($u_0 \ne v_0$) such that $f(u_0) = f(v_0)$. According to $f(x+1) = f(x) - 1$ ($\forall x$), $f(u_0-n) = f(v_0-n)$ (for any integer $n$), denote $n_0$ to be an integer such that $u_0-n_0, v_0-n_0 < 0 $ and denote $(u_1, v_1) = (u_0-n_0, v_0-n_0)$. By checking system of equations: $x+y = u_1; xy = v_1-1$, we find its discriminant is $u_1^2-4v_1+4$, which is positive given $v_1<0$. Therefore its root exists and we denote the root as $(x_0, y_0)$. Then $(x=x_0, y=y_0) \Rightarrow f(f(x_0)f(y_0)) + f(x_0+y_0) = f(x_0*y_0) \Rightarrow f(f(x_0)f(y_0)) + f(u) = f(v-1)$, which is $f(f(x_0)f(y_0)) = 1$. We know that $f(x) = 1$ has one and only one solution, which is $x = 0$, therefore we have $f(x_0)f(y_0) = 0 \Rightarrow x_0 = 1 or y_0 = 1$. In either case, we can conclude that $v_1 - 1 = u_1 - 1 \Rightarrow u_1 = v_1 \Rightarrow u_0 = v_0$, which is a contradiction. As a conclusion, we know that function $f$ is "distinct-valued".
+
+7. For any real number $x_0$, denote $y_0 = f(x_0)$. We know $f(f(x_0)) = 1- f(x_0)$, which is $f(y_0) = 1 - y_0$.
