@@ -1,10 +1,11 @@
-2017 IMO, problem 2
+## 2017 IMO, problem 2
 
+### Problem:
 Let $R$ be the set of real numbers. Determine all functions $f : R \rightarrow R$ such that, for
 all real numbers $x$ and $y$,
 $$f(f(x)f(y)) + f(x+y) = f(xy) (*).$$
 
-Solution:
+### Solution:
 $(x=0, y=0) \Rightarrow f(f(0)f(0)) = 0$. Denote $c = f(0)f(0)$, and $f(c) = 0$.
 
 If $c = 0 $, then $(x=x, y=0) \Rightarrow f(f(x)f(0)) + f(x) = f(0)$, which is $f(x) = 0$, therefore $f \equiv 0$. Plug this back into equation (*), it always holds. Therefore $f \equiv 0$ is a feasible solution for $f$, and to find other solutions, we assume $c \ne 0$ and $f(0) \ne 0$ hereafter.
