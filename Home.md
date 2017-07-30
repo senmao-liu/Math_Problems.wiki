@@ -3,7 +3,7 @@
 ### Problem:
 Let $R$ be the set of real numbers. Determine all functions $f : R \rightarrow R$ such that, for
 all real numbers $x$ and $y$,
-$$f(f(x)f(y)) + f(x+y) = f(xy). \hspace(2cm) (*)$$
+$$f(f(x)f(y)) + f(x+y) = f(xy). \ \ \ (*)$$
 
 ### Solution:
 1. $(x=0, y=0) \Rightarrow f(f(0)f(0)) = 0$. Denote $c = f(0)f(0)$, and $f(c) = 0$.
