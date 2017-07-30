@@ -23,8 +23,6 @@ all real numbers $x$ and $y$,
     4. $t \in B \Rightarrow 1-t \in B \Rightarrow f(1-t) = 1 - (1-t) = t$, thus $t$ is in range of $f$. Therefore $B = $ range of $f$.
     5. According to $f(x+1) = f(x) - 1$, if $t \in B$, then $t-1, t+1, t+n \in B$, where $n$ is any integer.
 
-6. According to equation 
-
 6. Suppose there exist two values $u_0$ and $v_0$ ($u_0 \ne v_0$) such that $f(u_0) = f(v_0)$. According to $f(x+1) = f(x) - 1$ ($\forall x$), $f(u_0-n) = f(v_0-n)$ (for any integer $n$), denote $n_0$ to be an integer such that $u_0-n_0, v_0-n_0 < 0 $ and denote $(u_1, v_1) = (u_0-n_0, v_0-n_0)$. By checking system of equations: $x+y = u_1; xy = v_1-1$, we find its discriminant is $u_1^2-4v_1+4$, which is positive given $v_1<0$. Therefore its root exists and we denote the root as $(x_0, y_0)$. Then $(x=x_0, y=y_0) \Rightarrow f(f(x_0)f(y_0)) + f(x_0+y_0) = f(x_0*y_0)$, which means $f(f(x_0)f(y_0)) + f(u) = f(v-1) \Rightarrow f(f(x_0)f(y_0)) = 1$. We know that $f(x) = 1$ has one and only one solution, which is $x = 0$, therefore we have $f(x_0)f(y_0) = 0 \Rightarrow$ $x_0 = 1$ or $y_0 = 1$. In either case, we can conclude that $v_1 - 1 = u_1 - 1 \Rightarrow u_1 = v_1 \Rightarrow u_0 = v_0$, which is a contradiction. As a conclusion, we know that function $f$ is "distinct-valued".
 
-7. For any real number $x_0$, denote $y_0 = f(x_0)$. We know $f(f(x_0)) = 1- f(x_0)$, which is $f(y_0) = 1 - y_0$.
+7. For any real number $x_0$, denote $y_0 = f(x_0)$. We have $y_0, 1-y_0 \in B$. Therefore $f(1-y_0) = 1 - (1-y_0) = y_0$. Given that function $f$ is distinct-valued, we have $x = 1-y_0$, therefore $B$ contains every real number. As a conclusion, equation (1) two and only two feasible solutions: $f(x) \equiv 1-x$ and $f(x) \equiv 0$.
