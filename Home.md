@@ -12,7 +12,7 @@ all real numbers $x$ and $y$,
 
 1. If $c = 0$, then $(x=x, y=0) \Rightarrow f(f(x)f(0)) + f(x) = f(0)$, which is $f(x) = 0$, therefore $f(x) \equiv 0$. Plugging this back into equation (1), we can see it always holds. Therefore $f(x) \equiv 0$ is a feasible solution for equation (1). In order to find other feasible solutions, we assume $f(0) \ne 0$ hereafter.
 
-1. If $c \ne 1$, denote $d = c/(c-1)$ (therefore $c+d = cd = c^2/(c-1)$), then $(x=c, y=d) \Rightarrow f(f(c)f(d)) + f(c+d) = f(cd)$, which is $f(0) = 0$ and this contradicts with the assumption of $f(0) \ne 0$. Therefore $c = 1$ and $f(1) = 0$. In other words, $f(x) = 0$ has one and only one root (given that $f(0) \ne 0$), which is $x = 1$.
+1. If $c \ne 1$, denote $d = c/(c-1)$ (therefore $c+d = cd = c^2/(c-1)$), then $(x=c, y=d) \Rightarrow f(f(c)f(d)) + f(c+d) = f(cd)$, which is $f(0) = 0$ and this contradicts with the assumption of $f(0) \ne 0$. Therefore $c = 1$ , $f(1) = 0$, and $f(0)f(0)=1$, which means $f(0)=1$ or $f(0)=-1$. In other words, $f(x) = 0$ has one and only one root (given that $f(0) \ne 0$), which is $x = 1$.
 
 1. $(x=x, y=1) \Rightarrow f(f(x)f(1)) + f(x+1) = f(x)$, which is $f(x+1) = f(x) - 1$. Applying this multiple times, we have $f(x+n) = f(x) - n$ (any integer $n$). Therefore $f(0) = 1$ and $f(n) = 1 - n$ (any integer $n$). In addition, if $f(x) = n$, then $f(x+n) = 0$, thus $f(x) = n$ has only one root, which is $x = 1 - n$.
 
